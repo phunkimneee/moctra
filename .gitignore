@@ -25,5 +25,3 @@ desktop.ini
 *.sublime-project
 *.sublime-workspace
 
-# --- Claude Code (tool AI) ---
-.claude/
