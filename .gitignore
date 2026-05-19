@@ -1,0 +1,29 @@
+# ============================================================
+#  Moctra Teashop — .gitignore
+# ============================================================
+
+# --- Credentials & môi trường (KHÔNG BAO GIỜ push lên GitHub) ---
+.env
+.env.local
+.env.*.local
+
+# --- Log files (chứa email thật, SMTP debug, payment logs) ---
+logs/
+*.log
+
+# --- Binary / Tool (file lớn, không thuộc source code) ---
+ngrok.exe
+
+# --- Hệ điều hành ---
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- IDE / Editor ---
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# --- Claude Code (tool AI) ---
+.claude/
